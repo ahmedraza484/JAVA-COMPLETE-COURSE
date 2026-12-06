@@ -1,4 +1,4 @@
-package chapter7;
+package chapter6;
 
 public class TwoDimensionArrays {
     public static void main(String args[]) {

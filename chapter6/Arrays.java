@@ -1,4 +1,4 @@
-package chapter7;
+package chapter6;
 
 public class Arrays {
     public static void main(String[] args) {
