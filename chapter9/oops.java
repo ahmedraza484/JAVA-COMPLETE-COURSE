@@ -8,10 +8,12 @@ public class oops {
         students.sum(4, 10);
 
         System.out.println(students.id);
+        System.out.println(students.fullName);
     }
 }
 
 class Students {
+    public String fullName = "Ahmed";
 
     void sum(int a, int b) {
         int sum = a + b;

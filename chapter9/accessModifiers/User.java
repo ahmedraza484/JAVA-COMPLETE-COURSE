@@ -1,7 +1,7 @@
 package chapter9.accessModifiers;
 
 class User {
-    private String password = "hudjjd";
+    String password = "hudjjd";
 
     protected String userToken = "userToken";
 
