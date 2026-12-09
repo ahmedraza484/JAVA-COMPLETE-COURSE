@@ -5,13 +5,40 @@ public class Patterns {
 
         // SOLID RECTANGLE PATTERN
 
+        // int n = 4;
+        // int m = 5;
+        // for (int i = 1; i <= n; i++) {
+        // for (int j = 1; j <= m; j++) {
+        // System.out.print("*");
+        // }
+        // System.out.println();
+        // }
+
         // SOLID RECTANGLE PATTERN END.
 
         // HOLLOW PAATTERN
 
+        // for (int i = 1; i <= n; i++) {
+        // for (int j = 1; j <= m; j++) {
+        // if (i == 1 || j == 1 || n == i || m == j) {
+        // System.out.print("*");
+        // } else {
+        // System.out.print(" ");
+        // }
+        // }
+        // System.out.println();
+        // }
+
         // HOLLOW PAATTERN END.
 
         // HALF PYRAMID PATTERN
+
+        // for (int i = 1; i <= n; i++) {
+        // for (int j = 1; j <= i; j++) {
+        // System.out.print("*");
+        // }
+        // System.out.println();
+        // }
 
         // HALF PYRAMID PATTERN END.
 
